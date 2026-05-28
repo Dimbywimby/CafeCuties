@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "mangrove_swamp",
+    "swamp",
+    "jungle",
+    "bamboo_jungle"
+  ],
+  "features": "cafecuties:rice",
+  "step": "vegetal_decoration"
+}

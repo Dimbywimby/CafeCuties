@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "experience": 1,
+  "cookingtime": 50,
+  "ingredient": {
+    "item": "cafecuties:rice"
+  },
+  "result": {
+    "id": "cafecuties:cooked_rice"
+  }
+}

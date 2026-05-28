@@ -1,0 +1,11 @@
+{
+  "_fv": 85,
+  "_type": "tab",
+  "definition": {
+    "name": "Cafe Cuties",
+    "icon": {
+      "value": "CUSTOM:MroewBlock"
+    },
+    "showSearch": false
+  }
+}

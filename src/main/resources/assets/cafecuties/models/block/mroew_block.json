@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "cafecuties:block/kittyroe_1",
+    "particle": "minecraft:block/lava_flow"
+  },
+  "render_type": "solid"
+}

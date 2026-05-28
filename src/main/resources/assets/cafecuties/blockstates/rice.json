@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "cafecuties:block/rice"
+    },
+    "half=lower": {
+      "model": "cafecuties:block/rice_bottom"
+    }
+  }
+}
